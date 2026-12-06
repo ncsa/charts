@@ -2,8 +2,8 @@
 
 ## Version Information
 
-- **Current Version**: `2.5.12`
-- **Last Updated**: 2026-11-22
+- **Current Version**: `2.5.13`
+- **Last Updated**: 2026-12-06
 
 ---
 
